@@ -1,0 +1,7 @@
+{
+  "preset": "ts-jest",
+  "testEnvironment": "node",
+  "testMatch": ["**/*.spec.ts"],
+  "setupFiles": ["<rootDir>/jest.setup.ts"],
+  "maxWorkers": 1
+}

@@ -1,0 +1,276 @@
+{
+  "sequence": 3,
+  "seed": [
+    {
+      "id": "b8045d7e-918b-41a8-9c4e-c8eb06a7ca8a",
+      "taskId": "6052e449-3e01-49f7-b6bf-e90910a8b480",
+      "position": 0,
+      "action": "Verify customer address",
+      "parameters": {},
+      "result": "Address verified: 14 Kordon Blvd, Apt 3, Izmir 35220.",
+      "confidence": 0.93,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T08:00:01.000Z"
+    },
+    {
+      "id": "a2c708ce-b886-4e40-8a16-990dd0ebec3f",
+      "taskId": "6052e449-3e01-49f7-b6bf-e90910a8b480",
+      "position": 1,
+      "action": "Check fiber availability",
+      "parameters": {
+        "question": "Confidence 48% is below the 70% threshold for \"Check fiber availability\". Approve or reject the proposed result."
+      },
+      "result": "No fiber record for this address. Nearest cabinet is 1.2 km away; VDSL up to 35 Mbps is likely.",
+      "confidence": 0.48,
+      "status": "WAITING_FOR_APPROVAL",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T08:00:06.000Z"
+    },
+    {
+      "id": "514a4569-2d2b-46d7-9be2-4ea86d3e3ba1",
+      "taskId": "5446475e-3cf1-4dcd-a817-1306504c372b",
+      "position": 0,
+      "action": "Look up order",
+      "parameters": {},
+      "result": "Order found: 2x router, delivered 2026-11-02, paid 2,340 TL.",
+      "confidence": 0.97,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T08:30:01.000Z"
+    },
+    {
+      "id": "fc2567ca-8cac-410d-b633-d25d301a7f06",
+      "taskId": "5446475e-3cf1-4dcd-a817-1306504c372b",
+      "position": 1,
+      "action": "Check refund policy",
+      "parameters": {},
+      "result": "Policy allows refunds within 14 days; shipping fee is non-refundable.",
+      "confidence": 0.88,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T08:30:06.000Z"
+    },
+    {
+      "id": "c340ba6e-1a14-4873-8c43-50b6faaf56d0",
+      "taskId": "5446475e-3cf1-4dcd-a817-1306504c372b",
+      "position": 2,
+      "action": "Calculate refund amount",
+      "parameters": {
+        "question": "Confidence 61% is below the 70% threshold for \"Calculate refund amount\". Approve or reject the proposed result."
+      },
+      "result": "Full refund of 2,340 TL, including the shipping fee.",
+      "confidence": 0.61,
+      "status": "WAITING_FOR_APPROVAL",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T08:30:11.000Z"
+    },
+    {
+      "id": "214497e2-4a64-4d69-9ee2-8ce975be89a8",
+      "taskId": "0f6f142b-4f7c-4aa6-8e27-59b747d484e4",
+      "position": 0,
+      "action": "Find existing appointment",
+      "parameters": {},
+      "result": "Appointment found: Tue 10:00-12:00, technician Kerem A.",
+      "confidence": 0.91,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T09:00:01.000Z"
+    },
+    {
+      "id": "6c4af518-d7dd-417a-b1e0-12a38b82dde0",
+      "taskId": "0f6f142b-4f7c-4aa6-8e27-59b747d484e4",
+      "position": 1,
+      "action": "Find available slots",
+      "parameters": {
+        "question": "Confidence 55% is below the 70% threshold for \"Find available slots\". Approve or reject the proposed result."
+      },
+      "result": "Only Saturday 10:00-12:00 is available this week; weekend visits carry a 150 TL fee.",
+      "confidence": 0.55,
+      "status": "WAITING_FOR_APPROVAL",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T09:00:06.000Z"
+    },
+    {
+      "id": "ee9b58cc-7c81-4800-ac27-ac91f53a5f40",
+      "taskId": "039ee328-8567-42d4-8937-531bb3265989",
+      "position": 0,
+      "action": "Fetch latest invoice",
+      "parameters": {},
+      "result": "Invoice 2026-11: 538 TL, up from 449 TL last month.",
+      "confidence": 0.95,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T09:30:01.000Z"
+    },
+    {
+      "id": "8ef886ab-b06a-40ce-8bb3-903fea35614a",
+      "taskId": "039ee328-8567-42d4-8937-531bb3265989",
+      "position": 1,
+      "action": "Explain charges",
+      "parameters": {
+        "question": "Confidence 42% is below the 70% threshold for \"Explain charges\". Approve or reject the proposed result."
+      },
+      "result": "The increase is likely a one-off installation fee.",
+      "confidence": 0.42,
+      "status": "WAITING_FOR_APPROVAL",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T09:30:06.000Z"
+    },
+    {
+      "id": "4edd4579-45fb-4700-87cc-1c283cfcb791",
+      "taskId": "649302a4-f9b1-4957-8e08-6d616e6c5b41",
+      "position": 0,
+      "action": "Run line test",
+      "parameters": {},
+      "result": "Line test: downstream 18 Mbps, SNR margin 4 dB, 2 disconnects in 24h.",
+      "confidence": 0.92,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T10:00:01.000Z"
+    },
+    {
+      "id": "c16f43ba-50a8-42c8-b364-0fe8ac3caf24",
+      "taskId": "649302a4-f9b1-4957-8e08-6d616e6c5b41",
+      "position": 1,
+      "action": "Interpret line test results",
+      "parameters": {
+        "question": "Confidence 63% is below the 70% threshold for \"Interpret line test results\". Approve or reject the proposed result."
+      },
+      "result": "Low SNR margin suggests in-home wiring noise; recommend replacing the splitter.",
+      "confidence": 0.63,
+      "status": "WAITING_FOR_APPROVAL",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T10:00:06.000Z"
+    },
+    {
+      "id": "1f1ce7c7-8d59-4757-8a03-fefb8a180473",
+      "taskId": "42daad2a-8ac7-4773-9446-e321ecdc3296",
+      "position": 0,
+      "action": "Validate number ownership",
+      "parameters": {
+        "question": "Confidence 58% is below the 70% threshold for \"Validate number ownership\". Approve or reject the proposed result."
+      },
+      "result": "ID number on the request matches the donor operator record, but the name has a typo (Aysel vs Aysal).",
+      "confidence": 0.58,
+      "status": "WAITING_FOR_APPROVAL",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T10:30:01.000Z"
+    },
+    {
+      "id": "5e65985a-e6d5-43a5-b14f-7bb495abce7d",
+      "taskId": "718c7a9d-43a5-43ab-b88b-b9e67277e44f",
+      "position": 0,
+      "action": "Check contract end date",
+      "parameters": {},
+      "result": "Contract ends 2027-03-01; 4 months remaining.",
+      "confidence": 0.9,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T11:00:01.000Z"
+    },
+    {
+      "id": "4ddfc652-2ae9-430f-b453-e35e091fe99d",
+      "taskId": "718c7a9d-43a5-43ab-b88b-b9e67277e44f",
+      "position": 1,
+      "action": "Calculate early termination fee",
+      "parameters": {
+        "question": "Confidence 52% is below the 70% threshold for \"Calculate early termination fee\". Approve or reject the proposed result."
+      },
+      "result": "Early termination fee is 1,200 TL.",
+      "confidence": 0.52,
+      "status": "FAILED",
+      "attempts": 1,
+      "error": null,
+      "comment": "Fee schedule used here is from 2024.",
+      "decidedBy": "1001",
+      "createdAt": "2026-11-25T11:00:06.000Z"
+    },
+    {
+      "id": "1f0a9c71-463d-4be3-a2a3-b384eac322a0",
+      "taskId": "8c9bd185-1788-4276-b5eb-a6de7d3a9834",
+      "position": 0,
+      "action": "Verify account owner",
+      "parameters": {},
+      "result": "Owner verified via SMS code.",
+      "confidence": 0.94,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T11:30:01.000Z"
+    },
+    {
+      "id": "c3a4abfc-1bba-447b-82b5-a5fb4bfa25d4",
+      "taskId": "8c9bd185-1788-4276-b5eb-a6de7d3a9834",
+      "position": 1,
+      "action": "Update email address",
+      "parameters": {
+        "question": "Confidence 66% is below the 70% threshold for \"Update email address\". Approve or reject the proposed result."
+      },
+      "result": "Email changed to deniz.yilmaz@example.com.",
+      "confidence": 0.66,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": "Customer spelled the full surname on the call.",
+      "decidedBy": "1001",
+      "createdAt": "2026-11-25T11:30:06.000Z"
+    },
+    {
+      "id": "c5f3d449-5e15-4b2f-8cef-67d13eb77715",
+      "taskId": "8c9bd185-1788-4276-b5eb-a6de7d3a9834",
+      "position": 2,
+      "action": "Send confirmation email",
+      "parameters": {},
+      "result": "Confirmation sent to deniz.yilmaz@example.com.",
+      "confidence": 0.9,
+      "status": "COMPLETED",
+      "attempts": 1,
+      "error": null,
+      "comment": null,
+      "decidedBy": null,
+      "createdAt": "2026-11-25T11:30:11.000Z"
+    }
+  ]
+}

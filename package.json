@@ -1,0 +1,17 @@
+{
+  "name": "supervised-inbox",
+  "private": true,
+  "scripts": {
+    "postinstall": "bun run install:api && bun run install:dashboard",
+    "install:api": "cd api && bun install",
+    "install:dashboard": "cd dashboard && bun install",
+    "dev": "concurrently -n api,dashboard -c blue,magenta \"cd api && bun run dev\" \"cd dashboard && bun run dev\"",
+    "dev:chaos": "concurrently -n api,dashboard -c blue,magenta \"cd api && bun run dev:chaos\" \"cd dashboard && bun run dev\"",
+    "test": "cd api && bun run test",
+    "typecheck": "cd api && bun run typecheck && cd ../dashboard && bun run typecheck",
+    "lint": "cd dashboard && bun run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

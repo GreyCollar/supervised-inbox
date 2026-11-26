@@ -1,0 +1,37 @@
+{
+  "sequence": 1,
+  "seed": [
+    {
+      "id": "7490da4c-f8f9-4d6b-8f38-0bd6970dbfbf",
+      "name": "Ava",
+      "description": "Sets up new home internet subscriptions.",
+      "icon": ":fluent-emoji:woman-technologist:",
+      "teamId": "add6dfa4-45ba-4da2-bc5c-5a529610b52f",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": "e461d7e8-7c09-4a73-ae85-5491601d87a8",
+      "name": "Kerem",
+      "description": "Handles refunds, invoices and billing questions.",
+      "icon": ":fluent-emoji:man-office-worker:",
+      "teamId": "add6dfa4-45ba-4da2-bc5c-5a529610b52f",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": "50ae2d17-bb6f-4c37-8e6e-32abc83d671b",
+      "name": "Deniz",
+      "description": "Schedules technician visits and diagnoses line problems.",
+      "icon": ":fluent-emoji:mechanic:",
+      "teamId": "add6dfa4-45ba-4da2-bc5c-5a529610b52f",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": "fd572e22-4396-4d4d-b7b0-d42e43b72eec",
+      "name": "Leia",
+      "description": "Answers questions for Good Galactic customers.",
+      "icon": ":fluent-emoji:robot:",
+      "teamId": "e6d4744d-a11b-4c75-acad-e24a02903729",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    }
+  ]
+}

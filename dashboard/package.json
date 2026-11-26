@@ -1,0 +1,36 @@
+{
+  "name": "supervised-inbox-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "rm -rf node_modules/.vite",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext ts,tsx"
+  },
+  "dependencies": {
+    "@canmingir/link": "1.2.96",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.11.5",
+    "@mui/material": "^7.3.9",
+    "@nucleoidai/react-event": "^1.1.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@typescript-eslint/eslint-plugin": "^6.18.1",
+    "@typescript-eslint/parser": "^6.18.1",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^8.8.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^2.8.8",
+    "typescript": "^5.7.3",
+    "vite": "^7.3.1"
+  }
+}

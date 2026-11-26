@@ -1,0 +1,45 @@
+[
+  {
+    "id": "fedex",
+    "name": "FedEx",
+    "description": "Create, track and cancel shipments.",
+    "icon": "simple-icons:fedex",
+    "variables": [
+      { "key": "API_KEY", "required": true, "secret": true },
+      { "key": "ACCOUNT_NUMBER", "required": true, "secret": false },
+      { "key": "DEFAULT_SERVICE", "required": false, "secret": false }
+    ]
+  },
+  {
+    "id": "crm",
+    "name": "CRM",
+    "description": "Look up customers, subscriptions and invoices.",
+    "icon": "mdi:account-box-outline",
+    "variables": [
+      { "key": "BASE_URL", "required": true, "secret": false },
+      { "key": "API_TOKEN", "required": true, "secret": true },
+      { "key": "REGION", "required": false, "secret": false }
+    ]
+  },
+  {
+    "id": "servicenow",
+    "name": "ServiceNow",
+    "description": "Open, update and approve service requests.",
+    "icon": "mdi:cloud-check-outline",
+    "variables": [
+      { "key": "INSTANCE_URL", "required": true, "secret": false },
+      { "key": "USERNAME", "required": true, "secret": false },
+      { "key": "PASSWORD", "required": true, "secret": true }
+    ]
+  },
+  {
+    "id": "gdrive",
+    "name": "Google Drive",
+    "description": "Search and read shared documents.",
+    "icon": "mdi:google-drive",
+    "variables": [
+      { "key": "SERVICE_ACCOUNT_JSON", "required": true, "secret": true },
+      { "key": "FOLDER_ID", "required": false, "secret": false }
+    ]
+  }
+]

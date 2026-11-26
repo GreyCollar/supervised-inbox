@@ -1,0 +1,13 @@
+{
+  "sequence": 1,
+  "seed": [
+    {
+      "id": "dd042019-09da-4283-9760-89dc4a6b6360",
+      "provider": "mock",
+      "model": "mock-small",
+      "inputPricePerMillion": 0.15,
+      "outputPricePerMillion": 0.6,
+      "createdAt": "2026-11-01T00:00:00.000Z"
+    }
+  ]
+}

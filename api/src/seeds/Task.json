@@ -1,0 +1,168 @@
+{
+  "sequence": 2,
+  "seed": [
+    {
+      "id": "6052e449-3e01-49f7-b6bf-e90910a8b480",
+      "description": "Set up home internet for Elif Kaya",
+      "status": "IN_PROGRESS",
+      "result": null,
+      "comment": null,
+      "agentId": "7490da4c-f8f9-4d6b-8f38-0bd6970dbfbf",
+      "inheritedSteps": [
+        {
+          "action": "Verify customer address"
+        },
+        {
+          "action": "Check fiber availability"
+        },
+        {
+          "action": "Recommend a plan"
+        },
+        {
+          "action": "Draft subscription contract"
+        }
+      ],
+      "createdAt": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "id": "5446475e-3cf1-4dcd-a817-1306504c372b",
+      "description": "Handle refund request #4812",
+      "status": "IN_PROGRESS",
+      "result": null,
+      "comment": null,
+      "agentId": "e461d7e8-7c09-4a73-ae85-5491601d87a8",
+      "inheritedSteps": [
+        {
+          "action": "Look up order"
+        },
+        {
+          "action": "Check refund policy"
+        },
+        {
+          "action": "Calculate refund amount"
+        },
+        {
+          "action": "Write reply to customer"
+        }
+      ],
+      "createdAt": "2026-11-25T08:30:00.000Z"
+    },
+    {
+      "id": "0f6f142b-4f7c-4aa6-8e27-59b747d484e4",
+      "description": "Reschedule technician visit for ticket T-2291",
+      "status": "IN_PROGRESS",
+      "result": null,
+      "comment": null,
+      "agentId": "50ae2d17-bb6f-4c37-8e6e-32abc83d671b",
+      "inheritedSteps": [
+        {
+          "action": "Find existing appointment"
+        },
+        {
+          "action": "Find available slots"
+        },
+        {
+          "action": "Confirm new slot with customer"
+        }
+      ],
+      "createdAt": "2026-11-25T09:00:00.000Z"
+    },
+    {
+      "id": "039ee328-8567-42d4-8937-531bb3265989",
+      "description": "Answer billing question from Murat Demir",
+      "status": "IN_PROGRESS",
+      "result": null,
+      "comment": null,
+      "agentId": "e461d7e8-7c09-4a73-ae85-5491601d87a8",
+      "inheritedSteps": [
+        {
+          "action": "Fetch latest invoice"
+        },
+        {
+          "action": "Explain charges"
+        },
+        {
+          "action": "Write reply to customer"
+        }
+      ],
+      "createdAt": "2026-11-25T09:30:00.000Z"
+    },
+    {
+      "id": "649302a4-f9b1-4957-8e08-6d616e6c5b41",
+      "description": "Diagnose slow connection complaint",
+      "status": "IN_PROGRESS",
+      "result": null,
+      "comment": null,
+      "agentId": "50ae2d17-bb6f-4c37-8e6e-32abc83d671b",
+      "inheritedSteps": [
+        {
+          "action": "Run line test"
+        },
+        {
+          "action": "Interpret line test results"
+        },
+        {
+          "action": "Write reply to customer"
+        }
+      ],
+      "createdAt": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "42daad2a-8ac7-4773-9446-e321ecdc3296",
+      "description": "Port-in request for number ending 4417",
+      "status": "IN_PROGRESS",
+      "result": null,
+      "comment": null,
+      "agentId": "7490da4c-f8f9-4d6b-8f38-0bd6970dbfbf",
+      "inheritedSteps": [
+        {
+          "action": "Validate number ownership"
+        },
+        {
+          "action": "Submit port-in request"
+        }
+      ],
+      "createdAt": "2026-11-25T10:30:00.000Z"
+    },
+    {
+      "id": "718c7a9d-43a5-43ab-b88b-b9e67277e44f",
+      "description": "Cancel subscription for account 50213",
+      "status": "FAILED",
+      "result": null,
+      "comment": null,
+      "agentId": "e461d7e8-7c09-4a73-ae85-5491601d87a8",
+      "inheritedSteps": [
+        {
+          "action": "Check contract end date"
+        },
+        {
+          "action": "Calculate early termination fee"
+        },
+        {
+          "action": "Write reply to customer"
+        }
+      ],
+      "createdAt": "2026-11-25T11:00:00.000Z"
+    },
+    {
+      "id": "8c9bd185-1788-4276-b5eb-a6de7d3a9834",
+      "description": "Update billing email for account 77810",
+      "status": "COMPLETED",
+      "result": "Confirmation sent to deniz.yilmaz@example.com.",
+      "comment": null,
+      "agentId": "e461d7e8-7c09-4a73-ae85-5491601d87a8",
+      "inheritedSteps": [
+        {
+          "action": "Verify account owner"
+        },
+        {
+          "action": "Update email address"
+        },
+        {
+          "action": "Send confirmation email"
+        }
+      ],
+      "createdAt": "2026-11-25T11:30:00.000Z"
+    }
+  ]
+}
