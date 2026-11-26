@@ -25,7 +25,7 @@ function Performance() {
             Not built yet
           </Typography>
           <Typography variant="body2" color="text.disabled">
-            See task F5 in TASKS.md.
+            See task F4 in TASKS.md.
           </Typography>
         </Card>
       </Box>
